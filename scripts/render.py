@@ -47,7 +47,6 @@ FETCH_IDENTITY = [
     ("base", "the himalaya"),
 ]
 THEMES = ["bardo", "synthetica", "cpunk", "akaito", "axionmorph", "omarchy-root-yaru-theme"]
-SITES = 14
 TZ_LABEL, TZ_OFFSET = "ist", timedelta(hours=5, minutes=30)
 
 WORDMARK = [
@@ -896,8 +895,18 @@ def footer(P: dict, D: dict) -> str:
 
 
 # ───────────────────────────────────────────────────────────────── main ──
+def count_sites() -> int:
+    """Number of cards in the web-design grid of README.md (drives the "NN sites" heading)."""
+    import re
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    start = text.find("<table>", text.find("head-web-dark.svg"))
+    end = text.find("</table>", start)
+    return len(re.findall(r"<td[^>]*>", text[start:end])) if start >= 0 else 0
+
+
 def main():
     demo = "--demo" in sys.argv
+    SITES = count_sites()
     D = derive(demo_data() if demo else fetch_live())
     ASSETS.mkdir(exist_ok=True)
 
