@@ -47,7 +47,7 @@ FETCH_IDENTITY = [
     ("base", "the himalaya"),
 ]
 THEMES = ["bardo", "synthetica", "cpunk", "akaito", "axionmorph", "omarchy-root-yaru-theme"]
-SITES = 9
+SITES = 14
 TZ_LABEL, TZ_OFFSET = "ist", timedelta(hours=5, minutes=30)
 
 WORDMARK = [

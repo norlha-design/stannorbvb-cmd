@@ -84,6 +84,10 @@ Each theme is a deliberate aesthetic system: palette, contrast ratios and syntax
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
+      <a href="https://namohexpedition.com"><img src="assets/sites/namoh-expedition.png" alt="Namoh Expedition" height="150"></a><br>
+      <b>▲ Namoh Expedition</b><br><sub>Ladakh bike and SUV tours</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
       <a href="https://rolangsrecords.com"><img src="https://github.com/user-attachments/assets/c0774b30-38b4-4a93-bd3d-80ed45bc5254" alt="Rolangs Records" height="150"></a><br>
       <b>⬡ Rolangs Records</b><br><sub>Record store</sub>
     </td>
@@ -91,12 +95,12 @@ Each theme is a deliberate aesthetic system: palette, contrast ratios and syntax
       <a href="https://bigfuz.com"><img src="https://github.com/user-attachments/assets/f169392a-c52b-40db-b613-d61da5e5770a" alt="Big Fuz" height="150"></a><br>
       <b>◈ Big Fuz</b><br><sub>JamPad</sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://ladakhbiketriporganiser.com"><img src="https://github.com/user-attachments/assets/2243133e-618f-4684-a5b9-8e279532c460" alt="Ladakh Bike Trip Organiser" height="150"></a><br>
       <b>⏃ Ladakh Bike Trip Organiser</b><br><sub>Himalayan motorcycle expeditions across Ladakh, Spiti, Nepal &amp; Bhutan</sub>
     </td>
-  </tr>
-  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://astentours.com"><img src="https://github.com/user-attachments/assets/8d540559-59e6-4a77-a444-0fb27a1e37dd" alt="Asten Tours" height="150"></a><br>
       <b>⌬ Asten Tours</b><br><sub>Customized Ladakh tours, BnB stays, bike &amp; taxi rentals</sub>
@@ -105,12 +109,12 @@ Each theme is a deliberate aesthetic system: palette, contrast ratios and syntax
       <a href="https://ladakhherbs.com"><img src="https://github.com/user-attachments/assets/0be085ac-d921-4fe3-bde0-9727b51df2ed" alt="LadakhHerbs" height="150"></a><br>
       <b>❀ LadakhHerbs</b><br><sub>Organic Himalayan products from the valleys of Ladakh</sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://hotelkesaarpalace.com"><img src="https://github.com/user-attachments/assets/d9be721e-20e0-4efe-9c3d-d8d70c771b61" alt="Kesaar Palace" height="150"></a><br>
       <b>⬢ Kesaar Palace</b><br><sub>Luxury hotel showcase</sub>
     </td>
-  </tr>
-  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://destinationladakh.in/"><img src="https://github.com/user-attachments/assets/e7d6df4a-2762-430a-a506-00490f0ccea2" alt="Destination Ladakh Tourism.Co" height="150"></a><br>
       <b>◉ Destination Ladakh</b><br><sub>Tourism platform for the Himalayan frontier</sub>
@@ -119,9 +123,29 @@ Each theme is a deliberate aesthetic system: palette, contrast ratios and syntax
       <a href="https://thevintagevillas.com"><img src="https://github.com/user-attachments/assets/e640bbc3-12c1-4588-8efe-88494a8f1591" alt="The Vintage Villas" height="150"></a><br>
       <b>◬ The Vintage Villas</b><br><sub>Boutique villa experience</sub>
     </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://ladakhhimalayanhub.com"><img src="https://github.com/user-attachments/assets/62cb3651-7a95-477f-bc2b-5f232b7812b0" alt="Ladakh Himalayan Hub" height="150"></a><br>
       <b>⬟ Ladakh Himalayan Hub</b><br><sub>Adventure and travel hub for Ladakh explorers</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://laladakh.com"><img src="assets/sites/la-ladakh.png" alt="LA Ladakh" height="150"></a><br>
+      <b>◭ LA Ladakh</b><br><sub>Journeys through the Himalayas</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://theappletreeladakh.com"><img src="assets/sites/hotel-apple-tree.png" alt="Hotel Apple Tree" height="150"></a><br>
+      <b>◍ Hotel Apple Tree</b><br><sub>Premium hotel in Leh</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://thetaruhotels.com"><img src="assets/sites/the-taru-hotel.png" alt="The Taru Hotel" height="150"></a><br>
+      <b>◇ The Taru Hotel</b><br><sub>Hotel by the Taru Group</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://tarumotors.com"><img src="assets/sites/taru-motors.png" alt="Taru Motors" height="150"></a><br>
+      <b>◆ Taru Motors</b><br><sub>Tata Motors &amp; Bobcat dealer in Leh</sub>
     </td>
   </tr>
 </table>
